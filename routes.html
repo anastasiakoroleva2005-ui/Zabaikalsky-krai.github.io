@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маршруты — Забайкалье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+
+    <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="routes.html" class="active">Маршруты</a>
+        <a href="about.html">О проекте</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <a href="index.html#booking" class="header-button">Записаться ↗</a>
+</header>
+
+<main class="container">
+
+    <section class="page-intro">
+        <span class="eyebrow">ИССЛЕДУЙТЕ РЕГИОН</span>
+        <h1>Туристические маршруты</h1>
+        <p>
+            От горных вершин до бескрайних степей.
+            Выберите направление для своего путешествия
+            по Забайкальскому краю.
+        </p>
+    </section>
+
+    <section class="section">
+
+        <div class="catalog-tools">
+
+            <input
+                type="search"
+                id="route-search"
+                placeholder="Поиск по названию или месту..."
+            >
+
+            <div class="filter-row">
+                <button class="filter active" data-filter="all">Все</button>
+                <button class="filter" data-filter="Природа">Природа</button>
+                <button class="filter" data-filter="Горы">Горы</button>
+                <button class="filter" data-filter="Культура">Культура</button>
+                <button class="filter" data-filter="Активный отдых">Активный отдых</button>
+            </div>
+
+        </div>
+
+        <div class="catalog-count" id="catalog-count"></div>
+
+        <div class="cards" id="all-routes"></div>
+
+        <p class="empty-message" id="empty-message" hidden>
+            По вашему запросу маршрутов не найдено.
+        </p>
+
+    </section>
+
+    <section class="section">
+        <div class="notice">
+            Информация о протяжённости и условиях посещения
+            приводится по доступным официальным источникам.
+            Перед поездкой обязательно проверяйте актуальный
+            статус маршрута и правила посещения.
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a href="index.html" class="logo footer-logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+        <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О проекте</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+        <span class="copyright">© 2026</span>
+    </div>
+</footer>
+
+<script src="routes-data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

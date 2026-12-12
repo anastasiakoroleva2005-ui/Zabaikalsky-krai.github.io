@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Туристические маршруты и путешествия по Забайкальскому краю.">
+    <title>Забайкалье — путешествия начинаются здесь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+
+    <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="routes.html">Маршруты</a>
+        <a href="about.html">О проекте</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <a href="#booking" class="header-button">Записаться на поездку ↗</a>
+</header>
+
+<main>
+
+    <!-- ПРИВЕТСТВЕННЫЙ ЭКРАН -->
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <span class="eyebrow">ТУРИЗМ · ЗАБАЙКАЛЬСКИЙ КРАЙ</span>
+
+            <h1>
+                ОТКРОЙТЕ<br>
+                ЗАБАЙКАЛЬЕ
+            </h1>
+
+            <p>
+                Путешествуйте по уникальным природным
+                территориям Восточной Сибири.
+                Выбирайте маршрут и отправляйтесь навстречу
+                новым впечатлениям.
+            </p>
+
+            <div class="hero-actions">
+                <a href="routes.html" class="btn">Выбрать маршрут →</a>
+                <a href="#advantages" class="text-link">Почему Забайкалье?</a>
+            </div>
+
+        </div>
+
+        <div class="hero-caption">
+            <span>ВОСТОЧНАЯ СИБИРЬ</span>
+            <span>РОССИЯ · 52°02′ С.Ш.</span>
+        </div>
+    </section>
+
+
+    <!-- ПРЕИМУЩЕСТВА -->
+
+    <section class="section container" id="advantages">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">НАШИ ПРЕИМУЩЕСТВА</span>
+                <h2>Почему стоит отправиться в путь?</h2>
+            </div>
+        </div>
+
+        <div class="advantages-grid">
+
+            <article class="advantage">
+                <span class="number">01</span>
+                <h3>Уникальные места</h3>
+                <p>
+                    Откройте природные достопримечательности,
+                    горные массивы, степи и озёра Забайкалья.
+                </p>
+            </article>
+
+            <article class="advantage">
+                <span class="number">02</span>
+                <h3>Настоящие маршруты</h3>
+                <p>
+                    Используйте сведения о существующих
+                    туристических маршрутах и официальных
+                    природных территориях.
+                </p>
+            </article>
+
+            <article class="advantage">
+                <span class="number">03</span>
+                <h3>Подготовка к поездке</h3>
+                <p>
+                    Изучите протяжённость, продолжительность,
+                    условия посещения и необходимые вещи.
+                </p>
+            </article>
+
+            <article class="advantage">
+                <span class="number">04</span>
+                <h3>Ответственный туризм</h3>
+                <p>
+                    Путешествуйте с уважением к природе,
+                    культуре и местным традициям.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПОПУЛЯРНЫЕ МАРШРУТЫ -->
+
+    <section class="section section-light">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">НАПРАВЛЕНИЯ</span>
+                    <h2>Популярные маршруты</h2>
+                    <p>Выберите путешествие по душе.</p>
+                </div>
+
+                <a href="routes.html" class="text-link">
+                    Все маршруты →
+                </a>
+            </div>
+
+            <div class="cards" id="featured-routes"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ОТЗЫВЫ -->
+
+    <section class="section container">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ВПЕЧАТЛЕНИЯ ПУТЕШЕСТВЕННИКОВ</span>
+                <h2>Отзывы туристов</h2>
+            </div>
+        </div>
+
+        <div class="reviews-grid">
+
+            <article class="review-card">
+                <span class="review-source">ОТЗЫВЫ</span>
+                <h3>Ваш отзыв может быть здесь</h3>
+                <p>
+                    Здесь размещаются реальные отзывы
+                    путешественников с указанием автора,
+                    посещённого маршрута и ссылки
+                    на первоисточник.
+                </p>
+                <span class="review-author">
+                    Раздел ожидает публикации подтверждённых отзывов
+                </span>
+            </article>
+
+            <article class="review-card">
+                <span class="review-source">ВАШЕ МНЕНИЕ</span>
+                <h3>Поделитесь впечатлениями</h3>
+                <p>
+                    Посетили интересное место в Забайкалье?
+                    Расскажите о своём путешествии.
+                </p>
+                <a href="contacts.html" class="text-link">
+                    Оставить отзыв →
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ФОРМА ЗАПИСИ -->
+
+    <section class="booking-section" id="booking">
+
+        <div class="container booking-grid">
+
+            <div>
+                <span class="eyebrow">ПЛАНИРУЙТЕ ПУТЕШЕСТВИЕ</span>
+                <h2>Ваше следующее приключение начинается здесь</h2>
+                <p>
+                    Оставьте заявку, чтобы узнать подробности
+                    о выбранном направлении.
+                </p>
+            </div>
+
+            <form class="booking-form" id="booking-form">
+
+                <label for="booking-name">Ваше имя</label>
+                <input id="booking-name" name="name"
+                    type="text" placeholder="Введите имя" required>
+
+                <label for="booking-contact">Телефон или email</label>
+                <input id="booking-contact" name="contact"
+                    type="text" placeholder="Контакт для связи" required>
+
+                <label for="booking-route">Интересующий маршрут</label>
+                <select id="booking-route" name="route" required>
+                    <option value="">Выберите маршрут</option>
+                </select>
+
+                <label for="booking-message">Комментарий</label>
+                <textarea id="booking-message" name="message"
+                    rows="3" placeholder="Ваш вопрос"></textarea>
+
+                <button class="btn" type="submit">
+                    Отправить заявку →
+                </button>
+
+                <p class="form-note">
+                    Демонстрационная форма. Для получения заявок
+                    необходимо подключить сервер или почтовый сервис.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- КОМАНДА -->
+
+    <section class="section container">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ЛЮДИ ПРОЕКТА</span>
+                <h2>Наша команда</h2>
+                <p>
+                    Информация о руководителе и экскурсоводах
+                    будет опубликована после подтверждения данных.
+                </p>
+            </div>
+        </div>
+
+        <div class="team-grid">
+
+            <article class="team-card">
+                <div class="team-placeholder">01</div>
+                <h3>Директор проекта</h3>
+                <p>Имя и биография уточняются.</p>
+            </article>
+
+            <article class="team-card">
+                <div class="team-placeholder">02</div>
+                <h3>Главный экскурсовод</h3>
+                <p>Имя и квалификация уточняются.</p>
+            </article>
+
+            <article class="team-card">
+                <div class="team-placeholder">03</div>
+                <h3>Экскурсоводы</h3>
+                <p>Состав команды уточняется.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПАРТНЕРЫ -->
+
+    <section class="section section-light">
+
+        <div class="container">
+
+            <span class="eyebrow">СОТРУДНИЧЕСТВО</span>
+            <h2>Наши партнёры</h2>
+
+            <div class="partners">
+                <div class="partner-placeholder">
+                    Партнёры проекта будут добавлены после согласования.
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- КОНТАКТЫ -->
+
+    <section class="section container">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">СВЯЗЬ С ПРОЕКТОМ</span>
+                <h2>Контакты</h2>
+                <p>
+                    Информационный туристический проект
+                    о Забайкальском крае.
+                </p>
+            </div>
+
+            <a href="contacts.html" class="btn">
+                Все контакты →
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+    <div class="container footer-inner">
+
+        <a href="index.html" class="logo footer-logo">
+            ЗАБАЙКАЛЬЕ<span>.</span>
+        </a>
+
+        <p>Туристический путеводитель по Забайкальскому краю.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="routes.html">Маршруты</a>
+            <a href="about.html">О проекте</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+
+        <span class="copyright">© 2026</span>
+
+    </div>
+</footer>
+
+
+<script src="routes-data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

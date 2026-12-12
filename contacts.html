@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Забайкалье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+
+    <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="routes.html">Маршруты</a>
+        <a href="about.html">О проекте</a>
+        <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+
+    <a href="routes.html" class="header-button">Выбрать маршрут ↗</a>
+</header>
+
+<main class="container">
+
+    <section class="page-intro">
+        <span class="eyebrow">ОБРАТНАЯ СВЯЗЬ</span>
+        <h1>Контакты</h1>
+        <p>
+            Свяжитесь с нами, чтобы задать вопрос,
+            предложить сотрудничество или поделиться
+            информацией о туристических местах.
+        </p>
+    </section>
+
+    <section class="section contact-layout">
+
+        <div class="contact-description">
+
+            <span class="eyebrow">МЫ НА СВЯЗИ</span>
+            <h2>Давайте знакомить людей с Забайкальем</h2>
+
+            <p>
+                Мы открыты к предложениям по развитию
+                туристического проекта, сотрудничеству
+                и публикации полезной информации.
+            </p>
+
+            <div class="contact-detail">
+                <span class="number">01</span>
+                <div>
+                    <h3>Регион</h3>
+                    <p>Забайкальский край, Россия</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span class="number">02</span>
+                <div>
+                    <h3>Тематика</h3>
+                    <p>Туристические маршруты и путешествия</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-form-card">
+
+            <h2>Написать нам</h2>
+
+            <form id="contact-form">
+
+                <label for="contact-name">Имя</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Ваше имя"
+                    required
+                >
+
+                <label for="contact-value">Контакт</label>
+                <input
+                    type="text"
+                    id="contact-value"
+                    name="contact"
+                    placeholder="Телефон или email"
+                    required
+                >
+
+                <label for="contact-topic">Тема обращения</label>
+                <select id="contact-topic" name="topic">
+                    <option>Вопрос о маршруте</option>
+                    <option>Сотрудничество</option>
+                    <option>Предложение нового маршрута</option>
+                    <option>Отзыв</option>
+                    <option>Другое</option>
+                </select>
+
+                <label for="contact-message">Сообщение</label>
+                <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Введите сообщение..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Подготовить письмо →
+                </button>
+
+                <p class="form-note">
+                    Для работы формы укажите настоящий адрес
+                    электронной почты в файле script.js.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a href="index.html" class="logo footer-logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+        <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="routes.html">Маршруты</a>
+            <a href="about.html">О проекте</a>
+        </div>
+        <span class="copyright">© 2026</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

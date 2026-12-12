@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туристический маршрут — Забайкалье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+
+    <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="routes.html" class="active">Маршруты</a>
+        <a href="about.html">О проекте</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <a href="index.html#booking" class="header-button">Записаться ↗</a>
+</header>
+
+<main class="container">
+
+    <div class="breadcrumbs">
+        <a href="index.html">Главная</a> /
+        <a href="routes.html">Маршруты</a> /
+        <span id="breadcrumb-title">Маршрут</span>
+    </div>
+
+    <section class="route-cover">
+
+        <img id="route-image" src="" alt="Фотография маршрута">
+
+        <div class="route-cover-content">
+            <span class="eyebrow" id="route-category"></span>
+            <h1 id="route-title">Загрузка маршрута...</h1>
+            <p id="route-intro"></p>
+
+            <a href="#route-booking" class="btn">
+                Оставить заявку →
+            </a>
+        </div>
+
+    </section>
+
+    <section class="route-facts">
+
+        <div class="fact">
+            <span>ПРОТЯЖЁННОСТЬ</span>
+            <strong id="route-distance"></strong>
+        </div>
+
+        <div class="fact">
+            <span>ПРОДОЛЖИТЕЛЬНОСТЬ</span>
+            <strong id="route-duration"></strong>
+        </div>
+
+        <div class="fact">
+            <span>СЕЗОН</span>
+            <strong id="route-season"></strong>
+        </div>
+
+        <div class="fact">
+            <span>СТОИМОСТЬ</span>
+            <strong id="route-price"></strong>
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <span class="eyebrow">ОПИСАНИЕ</span>
+        <h2>О маршруте</h2>
+
+        <div class="route-description" id="route-description"></div>
+
+    </section>
+
+    <section class="section section-light">
+
+        <div class="container-inner">
+
+            <span class="eyebrow">ПОДГОТОВКА</span>
+            <h2>Что нужно взять с собой</h2>
+
+            <ul class="preparation-list" id="route-preparation"></ul>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <span class="eyebrow">ПЛАНИРОВАНИЕ</span>
+        <h2>Расписание и посещение</h2>
+
+        <div class="schedule-card">
+            <h3>Информация о посещении</h3>
+            <p id="route-schedule"></p>
+            <a id="route-official" href="#" target="_blank"
+               rel="noopener noreferrer" class="text-link">
+                Официальный источник →
+            </a>
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <span class="eyebrow">ГАЛЕРЕЯ</span>
+        <h2>Фотографии маршрута</h2>
+
+        <div class="gallery" id="route-gallery"></div>
+
+    </section>
+
+    <section class="section">
+
+        <span class="eyebrow">ГЕОГРАФИЯ</span>
+        <h2>Расположение маршрута</h2>
+
+        <div class="map-frame">
+            <iframe
+                id="route-map"
+                title="Карта туристического маршрута"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <a id="route-map-link" href="#" target="_blank"
+           rel="noopener noreferrer" class="text-link">
+            Открыть карту →
+        </a>
+
+    </section>
+
+
+    <!-- ФОРМА ЗАПИСИ -->
+
+    <section class="booking-section" id="route-booking">
+
+        <div class="container booking-grid">
+
+            <div>
+                <span class="eyebrow">ВАШЕ ПУТЕШЕСТВИЕ</span>
+                <h2>Хотите отправиться по этому маршруту?</h2>
+                <p>
+                    Оставьте контакты, чтобы узнать условия
+                    посещения и возможные варианты организации поездки.
+                </p>
+            </div>
+
+            <form class="booking-form" id="route-booking-form">
+
+                <label for="route-name">Ваше имя</label>
+                <input id="route-name" name="name" required>
+
+                <label for="route-contact">Телефон или email</label>
+                <input id="route-contact" name="contact" required>
+
+                <input type="hidden" id="selected-route" name="route">
+
+                <label for="route-comment">Комментарий</label>
+                <textarea id="route-comment" name="message" rows="3"></textarea>
+
+                <button class="btn" type="submit">
+                    Отправить заявку →
+                </button>
+
+                <p class="form-note">
+                    Отправка заявок активируется после подключения
+                    почтового сервиса или серверной части сайта.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a href="index.html" class="logo footer-logo">ЗАБАЙКАЛЬЕ<span>.</span></a>
+        <div class="footer-links">
+            <a href="routes.html">Маршруты</a>
+            <a href="about.html">О проекте</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+        <span class="copyright">© 2026</span>
+    </div>
+</footer>
+
+<script src="routes-data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
